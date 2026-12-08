@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Stock Council · 公开页伴侣原型",
+  "version": "0.1.0",
+  "description": "点击后仅将白名单公开个股页的代码及查看事件发送到本机。无后台监控、无正文读取、无交易。",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "action": {"default_popup": "popup.html"}
+}

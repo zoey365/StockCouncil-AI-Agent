@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Stock Council 伴侣</title>
+<style>body{font:14px system-ui;width:320px;padding:16px;color:#243047}input[type=password]{box-sizing:border-box;width:100%;padding:9px;margin:8px 0}button{padding:12px;width:100%;margin-top:12px;border:0;border-radius:8px;background:#225aca;color:white}p{line-height:1.6}#status{white-space:pre-wrap}</style>
+<h2>公开页伴侣 · 实验原型</h2>
+<p>只记录你主动确认的一次公开个股首页查看。不会自动跟踪浏览，也不读取网页内容或账户。</p>
+<label>本机桥接配对码<input id="token" type="password" autocomplete="off"></label>
+<label><input type="checkbox" id="consent">当前是公开股票页，我同意记录股票代码和本次查看时间。</label>
+<button id="record">记录这次查看</button><button id="forget">断开并忘记配对码</button>
+<p id="status" role="status"></p><p>在独立伴侣页（localhost:8505）刷新查看记录，再由你选择是否邀请圆桌。手机原生 App 未接入。</p>
+<script src="public-page.js"></script><script src="popup.js"></script></html>
